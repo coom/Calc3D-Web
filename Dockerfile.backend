@@ -56,4 +56,4 @@ ENV HOME=/home/node
 EXPOSE 3001
 # La migration vers Prisma 7 est une décision délibérée, pas une affaire de démarrage de conteneur.
 ENV PRISMA_HIDE_UPDATE_MESSAGE=1
-CMD ["sh", "-c", "npx prisma db push --skip-generate && node dist/index.js"]
+CMD ["sh", "-c", "npx prisma db push --skip-generate && exec node dist/index.js"]
